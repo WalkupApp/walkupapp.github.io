@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WalkUp Songs — Terms of Service</title>
+    <link rel="canonical" href="https://walkupsongs.app/terms/">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        :root {
+            --navy:   #0d1b2a;
+            --blue:   #2563eb;
+            --blue2:  #1d4ed8;
+            --text:   #1e293b;
+            --muted:  #64748b;
+            --border: #e2e8f0;
+            --soft:   #f8fafc;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text);
+            background: #fff;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ── Nav ── */
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 200;
+            height: 68px;
+            background: rgba(255,255,255,0.88);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: -0.01em;
+        }
+        .nav-brand img { width: 30px; height: 30px; border-radius: 7px; }
+        .nav-dl {
+            display: inline-flex;
+            align-items: center;
+            background: var(--blue);
+            color: #fff;
+            padding: 0.5rem 1.2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: background 0.15s;
+        }
+        .nav-dl:hover { background: var(--blue2); }
+
+        /* ── Page header ── */
+        .page-header {
+            background: var(--soft);
+            border-bottom: 1px solid var(--border);
+            padding: 3rem 2rem 2.75rem;
+        }
+        .page-header-inner { max-width: 720px; margin: 0 auto; }
+        .breadcrumb {
+            display: inline-flex;
+            align-items: center;
+            color: var(--blue);
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+        .breadcrumb:hover { text-decoration: underline; }
+        .page-header h1 {
+            font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+            font-weight: 800;
+            letter-spacing: -0.035em;
+            color: var(--navy);
+            margin-bottom: 0.4rem;
+            line-height: 1.1;
+        }
+        .page-date { font-size: 0.875rem; color: var(--muted); }
+
+        /* ── Content ── */
+        main { padding: 3rem 2rem 5rem; }
+        .content-inner { max-width: 720px; margin: 0 auto; }
+
+        .intro {
+            font-size: 1rem;
+            color: var(--muted);
+            line-height: 1.75;
+            margin-bottom: 2.5rem;
+            padding-bottom: 2.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .policy-section { margin-bottom: 2.25rem; }
+        .policy-section h2 {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 0.75rem;
+        }
+        .policy-section p {
+            font-size: 0.9rem;
+            color: var(--muted);
+            line-height: 1.75;
+            margin-bottom: 0.6rem;
+        }
+        .policy-section ul {
+            margin: 0.5rem 0 0.75rem 1.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+        }
+        .policy-section li { font-size: 0.875rem; color: var(--muted); line-height: 1.7; }
+        .policy-section strong { color: var(--text); }
+        .policy-section a { color: var(--blue); text-decoration: none; }
+        .policy-section a:hover { text-decoration: underline; }
+
+        .highlight-box {
+            background: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            border-radius: 10px;
+            padding: 0.875rem 1.1rem;
+            margin-bottom: 0.75rem;
+            font-size: 0.875rem;
+            color: #166534;
+            line-height: 1.65;
+        }
+
+        /* ── Footer ── */
+        footer {
+            background: var(--soft);
+            border-top: 1px solid var(--border);
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        .footer-inner { max-width: 1200px; margin: 0 auto; }
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.25rem 2rem;
+            margin-bottom: 1.25rem;
+        }
+        .footer-links a { color: var(--muted); text-decoration: none; font-size: 0.875rem; transition: color 0.15s; }
+        .footer-links a:hover { color: var(--blue); }
+        .footer-lang { font-size: 0.8rem; color: #94a3b8; margin-bottom: 1rem; }
+        .footer-lang a { color: var(--blue); text-decoration: none; }
+        .footer-copy { font-size: 0.78rem; color: #94a3b8; line-height: 1.8; }
+
+        @media (max-width: 640px) {
+            .page-header { padding: 2rem 1.25rem 1.75rem; }
+            main { padding: 2rem 1.25rem 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="nav-inner">
+            <a href="/" class="nav-brand">
+                <img src="/icon.png" alt="WalkUp Songs">
+                WalkUp Songs
+            </a>
+            <a href="/#download" class="nav-dl" id="nav-dl-btn">Download Free</a>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="page-header-inner">
+            <a href="/" class="breadcrumb">← Home</a>
+            <h1>Terms of Service</h1>
+            <p class="page-date">Effective date: December 15, 2026</p>
+        </div>
+    </div>
+
+        <main>
+        <div class="content-inner">
+
+            <p class="intro">These terms cover your use of WalkUp Songs ("the App") on iPhone, iPad, Apple Watch, and Android. By downloading or using the App, you agree to them. If you don't agree, don't use the App. Nothing in these terms takes away rights you have under the consumer protection laws where you live.</p>
+
+            <div class="policy-section">
+                <h2>1. Using the App</h2>
+                <p>You may use the App to play walk-up songs, announcements, and sounds for your own teams and games. You agree not to:</p>
+                <ul>
+                    <li>Copy, resell, or redistribute the App, or try to get its source code, except where the law allows it.</li>
+                    <li>Use the App to break the law, a league's rules, or another person's rights.</li>
+                    <li>Use the App to get around the rules or limits of the music services it works with.</li>
+                </ul>
+            </div>
+
+            <div class="policy-section">
+                <h2>2. Your content</h2>
+                <p>You own what you add to the App: team and player names, jersey numbers, recordings, and song choices. You're responsible for it. Player names are often children's names, so add, share, or generate spoken names only for players whose families are comfortable with it.</p>
+                <p>How the App handles this information is described in the <a href="/privacy/">Privacy Policy</a>.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>3. Music and other services</h2>
+                <p>The App plays songs through Apple Music, Spotify, YouTube, and files on your device. We don't own or license that music. Each service's own terms apply when you use it through the App, and some songs or features need your own account or subscription with that service.</p>
+                <p>You're responsible for having the right to play music where you use the App. Public performance at a ballpark or event can need a license, which is usually the venue's or league's responsibility.</p>
+                <p>These services can change or stop working with the App at any time, outside our control. We try to keep the App working with them, but we can't promise that every song or service will always be available.</p>
+                <p>Suggested songs aim for clean versions, but we can't guarantee that every recording is free of explicit content. Listen before you play a song for a young team.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>4. Premium, subscriptions, and purchases</h2>
+                <p>Some features need Premium. Premium is sold through the App Store and Google Play as a subscription or a one-time purchase. Prices are shown in the App and the store before you buy.</p>
+                <ul>
+                    <li><strong>Subscriptions</strong> renew automatically at the end of each period unless you cancel at least 24 hours before it ends. The store charges your account for each renewal.</li>
+                    <li><strong>Free trials</strong> turn into a paid subscription when they end, unless you cancel before then.</li>
+                    <li><strong>Canceling</strong>: manage or cancel a subscription in your App Store or Google Play account settings. Deleting the App doesn't cancel it. See <a href="/cancellation/">how to cancel</a>.</li>
+                    <li><strong>One-time purchases</strong> unlock Premium for as long as the App is offered in that store, on devices signed in to the same store account.</li>
+                    <li><strong>Promotional codes</strong> are redeemed through the store. Any renewal terms and prices are shown when you redeem the code.</li>
+                    <li><strong>Free unlocks</strong> earned by watching an ad last for the time shown in the App.</li>
+                </ul>
+                <p>Payments are handled by Apple or Google. We don't receive your payment details.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>5. Refunds</h2>
+                <p>Refunds are handled by the store you bought from, under its policies: <a href="https://support.apple.com/118223">request a refund from Apple</a> or <a href="https://support.google.com/googleplay/answer/2479637">request a refund from Google Play</a>. Your rights under local consumer law still apply.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>6. AI voices and generated audio</h2>
+                <p>Premium voices can generate spoken player names and other audio. Generated audio is for use in the App with your team. Daily limits may apply, and the text-to-speech services the App uses may sometimes be unavailable.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>7. Ads</h2>
+                <p>The free version shows ads. Premium removes them. Ads are provided by Google AdMob, as described in the <a href="/privacy/">Privacy Policy</a>.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>8. Changes to the App</h2>
+                <p>We may add, change, or remove features, and we may stop offering the App. If we remove something you paid for, we'll do what the store and the law require.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>9. No warranty</h2>
+                <p>The App is provided "as is" and "as available". To the extent the law allows, we don't promise that it will be free of errors or always available, or that every song will play on time during a game.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>10. Limit of liability</h2>
+                <p>To the extent the law allows, we aren't liable for indirect or consequential losses from using the App, and our total liability is limited to the amount you paid for the App and Premium in the 12 months before the claim. Some places don't allow these limits, so they may not apply to you.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>11. App Store terms</h2>
+                <p>If you got the App from the App Store, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's Licensed Application End User License Agreement</a> also applies. Apple isn't responsible for the App or its support.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>12. Governing law</h2>
+                <p>These terms are governed by the laws of the State of Washington, USA, except where the law of the country you live in gives you rights that can't be changed by agreement.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>13. Changes to these terms</h2>
+                <p>We may update these terms as the App changes. Changes are posted on this page with a new effective date. If you keep using the App after a change, the new terms apply.</p>
+            </div>
+
+            <div class="policy-section">
+                <h2>14. Contact</h2>
+                <p>If you have questions about these terms, contact us at <a href="mailto:walkupmusicapp@gmail.com">walkupmusicapp@gmail.com</a>.</p>
+            </div>
+
+        </div>
+</main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/support/">Support &amp; FAQ</a>
+                <a href="/local-files/">Local Files Guide</a>
+                <a href="/share-team/">Share a Team</a>
+                <a href="/cancellation/">Cancel Subscription</a>
+                <a href="/privacy/">Privacy Policy</a>
+                <a href="/spotify/">Spotify Setup</a>
+            </div>
+            <p class="footer-copy">&copy; 2025 WalkUp Songs. All rights reserved.</p>
+        </div>
+    </footer>
+
+<script>
+(function() {
+    var btn = document.getElementById('nav-dl-btn');
+    if (!btn) return;
+    var ua = navigator.userAgent || '';
+    if (/android/i.test(ua)) {
+        btn.href = 'https://play.google.com/store/apps/details?id=com.walkupsongs.app';
+        btn.target = '_blank'; btn.rel = 'noopener';
+    } else if (/iphone|ipad|ipod/i.test(ua)) {
+        btn.href = 'https://apps.apple.com/app/walk-up-songs/id6760240442';
+        btn.target = '_blank'; btn.rel = 'noopener';
+    } else {
+        btn.href = '/#download';
+    }
+})();
+</script>
+
+</body>
+</html>
